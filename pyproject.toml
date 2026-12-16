@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pwned-password-checker"
+version = "0.1.0"
+description = "Check passwords against Have I Been Pwned without sending them: k-anonymity online, or fully offline."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Umar Mushtaq" }]
+requires-python = ">=3.10"
+keywords = ["haveibeenpwned", "password-security", "k-anonymity", "ntlm", "cli"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Security",
+  "Environment :: Console",
+]
+
+[project.urls]
+Homepage = "https://github.com/iamumarmushtaq/pwned-password-checker"
+
+[project.scripts]
+pwned-password-checker = "pwned_password_checker:main"
+
+[tool.setuptools]
+py-modules = ["pwned_password_checker"]
